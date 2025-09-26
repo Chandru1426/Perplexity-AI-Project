@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started - AI Features</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url(robot-7768527_1280.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    <style>
+        .features-section {
+            padding: 40px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .features-cards {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .feature-card {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 2px 16px rgba(219,52,119,0.12);
+            padding: 32px 28px;
+            width: 220px;
+            text-align: center;
+            transition: transform 0.25s, box-shadow 0.25s;
+            cursor: pointer;
+        }
+        .feature-card:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 32px 4px rgba(219,52,119,0.35), 0 2px 16px rgba(0,0,0,0.10);
+        }
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+        }
+        .hologram-section {
+            margin: 60px 0 40px 0;
+            display: flex;
+            justify-content: center;
+        }
+        .holo-card {
+            width: 260px;
+            height: 180px;
+            perspective: 1000px;
+        }
+        .holo-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.7s cubic-bezier(.4,2,.6,1);
+            transform-style: preserve-3d;
+        }
+        .holo-card:hover .holo-inner {
+            transform: rotateY(180deg);
+        }
+        .holo-front, .holo-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 18px;
+            box-shadow: 0 2px 16px rgba(219,52,119,0.18);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2em;
+        }
+        .holo-front {
+            background: linear-gradient(135deg, #fff 60%, #eec6d6 100%);
+        }
+        .holo-back {
+            background: linear-gradient(135deg, #db3477 60%, #fff 100%);
+            color: #fff;
+            transform: rotateY(180deg);
+        }
+        .holo-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <section class="features-section">
+        <h2 style="text-align: center;">AI Features</h2>
+        <div class="features-cards">
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>AI Chat</h3>
+                <p>Conversational AI for instant support and engagement.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Smart Analytics</h3>
+                <p>Advanced analytics for actionable business insights.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Data</h3>
+                <p>Robust security to protect your valuable information.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔮</div>
+                <h3>Predictive AI</h3>
+                <p>Forecast trends and outcomes with predictive models.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="hologram-section">
+        <div class="holo-card">
+            <div class="holo-inner">
+                <div class="holo-front">
+                    <div class="holo-icon">🤖</div>
+                    <div>Predictive AI</div>
+                </div>
+                <div class="holo-back">
+                    <div>Predictive AI uses machine learning to forecast future events, helping you make data-driven decisions with confidence.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
